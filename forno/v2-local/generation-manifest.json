@@ -1,0 +1,65 @@
+{
+  "pastries": [
+    {
+      "food": "eclair",
+      "dip": "ganache",
+      "path": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-f9c329be-d1e9-43cb-b8ff-bcf72ab11bbb.png"
+    },
+    {
+      "food": "croissant",
+      "dip": "vanilla",
+      "path": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-e6d20c77-2d33-4666-942c-17f8cf7c01d5.png"
+    },
+    {
+      "food": "eclair",
+      "dip": "vanilla",
+      "path": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-20828b27-74b3-4f21-9041-3114c5151390.png"
+    },
+    {
+      "food": "croissant",
+      "dip": "ganache",
+      "path": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-9e952920-4be1-4dce-a908-7fd58ac4abce.png"
+    },
+    {
+      "food": "roll",
+      "dip": "vanilla",
+      "path": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-02eeb8d7-583a-4c7d-98d9-0666ac78f4f8.png"
+    },
+    {
+      "food": "croissant",
+      "dip": "pistachio",
+      "path": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-615705c3-df1b-48fd-a63f-1ef9c29d5bc7.png"
+    },
+    {
+      "food": "roll",
+      "dip": "ganache",
+      "path": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-349b835f-aa02-4368-a777-1971e33453d2.png"
+    },
+    {
+      "food": "cookie",
+      "dip": "vanilla",
+      "path": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-97dae5ec-da91-49ee-b4fd-53f46712c468.png"
+    },
+    {
+      "food": "roll",
+      "dip": "pistachio",
+      "path": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-32a05d39-f4b0-4b0d-a249-16c2410659ab.png"
+    },
+    {
+      "food": "cookie",
+      "dip": "ganache",
+      "path": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-d187310c-3642-4446-b31f-fdd1c09e890f.png"
+    },
+    {
+      "food": "cookie",
+      "dip": "pistachio",
+      "path": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-f783b43c-9aaf-40f0-9dea-25a6c632e08f.png"
+    },
+    {
+      "food": "eclair",
+      "dip": "pistachio",
+      "path": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-cccc271d-8782-4238-a0ff-339b170944ab.png"
+    }
+  ],
+  "wood": "C:\\Users\\omarh\\.codex\\generated_images\\01a29398-d5ee-7761-80fd-8bfcd9dbf508\\exec-a347d0b7-7271-43f4-8312-40b49d333685.png"
+}
