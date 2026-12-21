@@ -1,0 +1,52 @@
+{
+  "bottom": {
+    "width": 1662,
+    "height": 780,
+    "ratio": 0.4693
+  },
+  "top": {
+    "width": 1688,
+    "height": 782,
+    "ratio": 0.4633
+  },
+  "fried": {
+    "width": 1730,
+    "height": 807,
+    "ratio": 0.4665
+  },
+  "patty": {
+    "width": 1707,
+    "height": 777,
+    "ratio": 0.4552
+  },
+  "cheese": {
+    "width": 1680,
+    "height": 817,
+    "ratio": 0.4863
+  },
+  "lettuce": {
+    "width": 1856,
+    "height": 791,
+    "ratio": 0.4262
+  },
+  "pickle": {
+    "width": 1850,
+    "height": 705,
+    "ratio": 0.3811
+  },
+  "tomato": {
+    "width": 1670,
+    "height": 859,
+    "ratio": 0.5144
+  },
+  "onion": {
+    "width": 1582,
+    "height": 691,
+    "ratio": 0.4368
+  },
+  "bacon": {
+    "width": 2053,
+    "height": 508,
+    "ratio": 0.2474
+  }
+}
