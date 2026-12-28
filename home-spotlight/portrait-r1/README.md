@@ -1,0 +1,3 @@
+# Homepage portrait editorial assets
+
+Owner requires professional modern subject-relevant imagery and9:16portrait in the homepage Explore spotlight.17original illustrative concepts generated with built-in image_gen,2026-12-28. Full prompt set in prompts.json; originals preserved in originals/. Not actual software screenshots, product catalogue photos or engineering output evidence. Exact9:16WebP variants540x960 and900x1600,quality0.88. Generated sources are already portrait; encoding normalizes fractional pixel ratio only, with no creative modification. SourcePNG dimensions may differ slightly; deliveredWebPs and rendered frame are exactly9:16. Website references commit-pinned assets.

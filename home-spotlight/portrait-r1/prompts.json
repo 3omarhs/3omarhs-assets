@@ -1,0 +1,91 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-12-28",
+  "images": [
+    {
+      "key": "systems",
+      "prompt": "Vertical portrait9:16 premium modern business-software workstation. Desktop monitor above showing tasteful ERP chart/dashboard shapes, tablet below with Kanban layout, no readable text/logos. Warm ivory stone/sage/terracotta, realistic light and tactile materials, entire subject within narrow portrait safe area.",
+      "original": "originals/systems.png"
+    },
+    {
+      "key": "creative",
+      "prompt": "VERTICAL PORTRAIT 9:16, tall narrow editorial photograph. This is a portrait website service spotlight image, NOT landscape or square. Premium photorealistic commercial photography, believable real materials and contact shadows, sophisticated modern art direction, warm stone/ivory and restrained sage/terracotta, natural softbox light, exceptional clarity. Arrange objects VERTICALLY and fit the entire important subject within a narrow 9:16 safe frame with generous margins. No readable words, logos, watermarks, no flat icon, no cartoon, no floating UI card. Final output intended as 900x1600 portrait. A modern digital creative studio: monitor at the upper center showing a beautiful mountain landscape in a visual editing interface with no legible text; below it on a refined desk a pen tablet and stylus, camera lens and tasteful paper color samples. Tall coherent workstation composition.",
+      "original": "originals/creative.png"
+    },
+    {
+      "key": "network",
+      "prompt": "VERTICAL PORTRAIT 9:16, tall narrow editorial photograph. This is a portrait website service spotlight image, NOT landscape or square. Premium photorealistic commercial photography, believable real materials and contact shadows, sophisticated modern art direction, warm stone/ivory and restrained sage/terracotta, natural softbox light, exceptional clarity. Arrange objects VERTICALLY and fit the entire important subject within a narrow 9:16 safe frame with generous margins. No readable words, logos, watermarks, no flat icon, no cartoon, no floating UI card. Final output intended as 900x1600 portrait. A refined connectivity workstation in a tall composition: sculptural matte-white Wi-Fi router and neat ethernet cable in the foreground below, slim laptop behind above with a subtle line chart, soft office background. Premium networking and speed-test concept.",
+      "original": "originals/network.png"
+    },
+    {
+      "key": "privacy",
+      "prompt": "VERTICAL PORTRAIT 9:16, tall narrow editorial photograph. This is a portrait website service spotlight image, NOT landscape or square. Premium photorealistic commercial photography, believable real materials and contact shadows, sophisticated modern art direction, warm stone/ivory and restrained sage/terracotta, natural softbox light, exceptional clarity. Arrange objects VERTICALLY and fit the entire important subject within a narrow 9:16 safe frame with generous margins. No readable words, logos, watermarks, no flat icon, no cartoon, no floating UI card. Final output intended as 900x1600 portrait. A premium digital security still life arranged vertically: closed aluminum laptop extending into background, small unbranded USB security key prominently below center beside a smartphone with a minimal lock motif. Graphite and stone texture, confident realistic privacy image without giant padlock props.",
+      "original": "originals/privacy.png"
+    },
+    {
+      "key": "study",
+      "prompt": "VERTICAL PORTRAIT 9:16, tall narrow editorial photograph. This is a portrait website service spotlight image, NOT landscape or square. Premium photorealistic commercial photography, believable real materials and contact shadows, sophisticated modern art direction, warm stone/ivory and restrained sage/terracotta, natural softbox light, exceptional clarity. Arrange objects VERTICALLY and fit the entire important subject within a narrow 9:16 safe frame with generous margins. No readable words, logos, watermarks, no flat icon, no cartoon, no floating UI card. Final output intended as 900x1600 portrait. Tall beautifully arranged knowledge workspace: slim tablet displaying a clean chart/document layout in the upper background, open premium notebook with geometric diagrams below, mechanical pencil, scientific calculator and stacked books. No readable text.",
+      "original": "originals/study.png"
+    },
+    {
+      "key": "social",
+      "prompt": "VERTICAL PORTRAIT 9:16, tall narrow editorial photograph. This is a portrait website service spotlight image, NOT landscape or square. Premium photorealistic commercial photography, believable real materials and contact shadows, sophisticated modern art direction, warm stone/ivory and restrained sage/terracotta, natural softbox light, exceptional clarity. Arrange objects VERTICALLY and fit the entire important subject within a narrow 9:16 safe frame with generous margins. No readable words, logos, watermarks, no flat icon, no cartoon, no floating UI card. Final output intended as 900x1600 portrait. A sophisticated creator workspace with an upright smartphone on stand as central vertical hero, screen displays visual thumbnail content calendar with no readable text; compact mirrorless camera and planner notebook below, quiet contemporary backdrop.",
+      "original": "originals/social.png"
+    },
+    {
+      "key": "audio",
+      "prompt": "VERTICAL PORTRAIT 9:16, tall narrow editorial photograph. This is a portrait website service spotlight image, NOT landscape or square. Premium photorealistic commercial photography, believable real materials and contact shadows, sophisticated modern art direction, warm stone/ivory and restrained sage/terracotta, natural softbox light, exceptional clarity. Arrange objects VERTICALLY and fit the entire important subject within a narrow 9:16 safe frame with generous margins. No readable words, logos, watermarks, no flat icon, no cartoon, no floating UI card. Final output intended as 900x1600 portrait. Tall professional voice/audio studio composition: elegant unbranded broadcast microphone in the upper-center foreground, premium headphones below on a warm desk, laptop waveform softly visible behind, subtle acoustic treatment. Realistic tactile materials.",
+      "original": "originals/audio.png"
+    },
+    {
+      "key": "ai",
+      "prompt": "VERTICAL PORTRAIT 9:16, tall narrow editorial photograph. This is a portrait website service spotlight image, NOT landscape or square. Premium photorealistic commercial photography, believable real materials and contact shadows, sophisticated modern art direction, warm stone/ivory and restrained sage/terracotta, natural softbox light, exceptional clarity. Arrange objects VERTICALLY and fit the entire important subject within a narrow 9:16 safe frame with generous margins. No readable words, logos, watermarks, no flat icon, no cartoon, no floating UI card. Final output intended as 900x1600 portrait. A tall sculptural translucent glass form on a matte stone pedestal, delicate warm luminous geometric internal structure, softly blurred modern creative technology workstation behind. Premium tangible advanced-AI concept, no robot faces or floating icons.",
+      "original": "originals/ai.png"
+    },
+    {
+      "key": "hero",
+      "prompt": "VERTICAL PORTRAIT 9:16, tall narrow editorial photograph. This is a portrait website service spotlight image, NOT landscape or square. Premium photorealistic commercial photography, believable real materials and contact shadows, sophisticated modern art direction, warm stone/ivory and restrained sage/terracotta, natural softbox light, exceptional clarity. Arrange objects VERTICALLY and fit the entire important subject within a narrow 9:16 safe frame with generous margins. No readable words, logos, watermarks, no flat icon, no cartoon, no floating UI card. Final output intended as 900x1600 portrait. A premium industrial designer's studio still life composed vertically: sculptural matte ivory printed object in the middle, open precision kraft packaging box behind above, subtle two-part metal tooling mold beside the object, neat small green microcontroller PCB and unfolded dieline below on warm stone table. Elegant coherent realistic product-development scene.",
+      "original": "originals/hero.png"
+    },
+    {
+      "key": "box",
+      "prompt": "VERTICAL PORTRAIT 9:16 editorial photograph, tall narrow composition, NOT landscape or square. Professional modern commercial product photography, exceptionally high material quality and realistic lighting/contact shadows, warm stone/ivory studio, muted sage/terracotta accents. Arrange subjects vertically and keep ALL key objects inside a narrow 9:16 safe area with clear margins. No words, text, logos, watermark, UI overlays, flat icons or cartoon. Intended final portrait900x1600. Open premium kraft packaging box with precise lid fold, tall open lid behind; small ivory carton and real unfolded scored cardboard dieline arranged below. Rich tactile kraft-paper texture, believable construction, beautiful high-end packaging shoot.",
+      "original": "originals/box.png"
+    },
+    {
+      "key": "pulp",
+      "prompt": "VERTICAL PORTRAIT 9:16 editorial photograph, tall narrow composition, NOT landscape or square. Professional modern commercial product photography, exceptionally high material quality and realistic lighting/contact shadows, warm stone/ivory studio, muted sage/terracotta accents. Arrange subjects vertically and keep ALL key objects inside a narrow 9:16 safe area with clear margins. No words, text, logos, watermark, UI overlays, flat icons or cartoon. Intended final portrait900x1600. Two realistic matched molded-pulp tray press tools arranged vertically: upright sage female tray cavity with small water-drainage holes behind above, matching male plunger and natural beige molded-fiber tray below in foreground. Beautiful plausible manufacturing-tool still life.",
+      "original": "originals/pulp.png"
+    },
+    {
+      "key": "silicone",
+      "prompt": "VERTICAL PORTRAIT 9:16 editorial photograph, tall narrow composition, NOT landscape or square. Professional modern commercial product photography, exceptionally high material quality and realistic lighting/contact shadows, warm stone/ivory studio, muted sage/terracotta accents. Arrange subjects vertically and keep ALL key objects inside a narrow 9:16 safe area with clear margins. No words, text, logos, watermark, UI overlays, flat icons or cartoon. Intended final portrait900x1600. Tall ivory sculptural vase master centered between two thin rigid 3D-printed outer casting-shell halves, muted terracotta and slate blue; translucent flexible silicone mold detail resting below on a compact base. Professional refined product-prototyping image, no clamps.",
+      "original": "originals/silicone.png"
+    },
+    {
+      "key": "print",
+      "prompt": "VERTICAL PORTRAIT 9:16 editorial photograph, tall narrow composition, NOT landscape or square. Professional modern commercial product photography, exceptionally high material quality and realistic lighting/contact shadows, warm stone/ivory studio, muted sage/terracotta accents. Arrange subjects vertically and keep ALL key objects inside a narrow 9:16 safe area with clear margins. No words, text, logos, watermark, UI overlays, flat icons or cartoon. Intended final portrait900x1600. A beautiful tall matte-ivory parametric 3D-printed vase with fine FDM layer lines as central subject, smaller slate-blue mechanical bracket below in front, unbranded filament spool behind. Extraordinary product photography of tangible printing samples.",
+      "original": "originals/print.png"
+    },
+    {
+      "key": "electronics",
+      "prompt": "VERTICAL PORTRAIT 9:16 editorial photograph, tall narrow composition, NOT landscape or square. Professional modern commercial product photography, exceptionally high material quality and realistic lighting/contact shadows, warm stone/ivory studio, muted sage/terracotta accents. Arrange subjects vertically and keep ALL key objects inside a narrow 9:16 safe area with clear margins. No words, text, logos, watermark, UI overlays, flat icons or cartoon. Intended final portrait900x1600. Tall macro product photo composition of a professional unbranded green microcontroller board with realistic black chips/gold traces/pins placed above center, a compact breadboard sensor prototype and neatly arranged short jumper wires below. Modern embedded electronics.",
+      "original": "originals/electronics.png"
+    },
+    {
+      "key": "gold",
+      "prompt": "VERTICAL PORTRAIT 9:16 editorial photograph, tall narrow composition, NOT landscape or square. Professional modern commercial product photography, exceptionally high material quality and realistic lighting/contact shadows, warm stone/ivory studio, muted sage/terracotta accents. Arrange subjects vertically and keep ALL key objects inside a narrow 9:16 safe area with clear margins. No words, text, logos, watermark, UI overlays, flat icons or cartoon. Intended final portrait900x1600. A sophisticated vertical jewellery/gold-price editorial still life: polished small gold bars and delicate gold ring on natural stone, refined digital scale and subtle chart on tablet softly behind. Realistic precious metal reflections and quiet luxury financial product photography, no legible numbers or brands.",
+      "original": "originals/gold.png"
+    },
+    {
+      "key": "whiteboard",
+      "prompt": "VERTICAL PORTRAIT 9:16 editorial photograph, tall narrow composition, NOT landscape or square. Professional modern commercial product photography, exceptionally high material quality and realistic lighting/contact shadows, warm stone/ivory studio, muted sage/terracotta accents. Arrange subjects vertically and keep ALL key objects inside a narrow 9:16 safe area with clear margins. No words, text, logos, watermark, UI overlays, flat icons or cartoon. Intended final portrait900x1600. A refined vertical modern brainstorming workspace: large slim tablet upright showing crisp hand-drawn flowchart and colored diagram shapes without readable text, elegant stylus and notebook below, quiet daylight design office. Professional realistic digital whiteboard concept, not a generic isolated icon.",
+      "original": "originals/whiteboard.png"
+    },
+    {
+      "key": "barcode",
+      "prompt": "VERTICAL PORTRAIT 9:16 editorial photograph, tall narrow composition, NOT landscape or square. Professional modern commercial product photography, exceptionally high material quality and realistic lighting/contact shadows, warm stone/ivory studio, muted sage/terracotta accents. Arrange subjects vertically and keep ALL key objects inside a narrow 9:16 safe area with clear margins. No words, text, logos, watermark, UI overlays, flat icons or cartoon. Intended final portrait900x1600. A premium vertical commercial packaging/label workflow still life: neat real unbranded kraft product cartons with sharp realistic barcode/QR labels, compact handheld barcode scanner and label roll below in foreground. Clean contemporary product photography; no readable text or logos, no oversized floating code icon.",
+      "original": "originals/barcode.png"
+    }
+  ]
+}
