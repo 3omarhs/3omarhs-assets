@@ -1,0 +1,46 @@
+{
+  "tool": "built-in image_gen",
+  "date": "2026-12-28",
+  "images": [
+    {
+      "key": "systems",
+      "prompt": "Create a premium photorealistic editorial photograph for a professional website homepage service spotlight. Landscape 3:2, tactile real materials, sophisticated modern art direction, excellent clarity, warm neutral stone/ivory workspace with restrained sage and terracotta accents, natural softbox light and realistic shadows. Main subject centered and legible in a crop. No words, no logos, no watermarks, no stock icon, no floating UI card, no cartoon, no generic flat illustration. A refined modern business software workstation: beautiful widescreen monitor on a professional desk and a tablet, screens showing a sophisticated ERP dashboard with tasteful small chart shapes and a Kanban task board, clean plausible interface layouts without readable text. Small architectural sample and notebook, polished contemporary office, genuine high-end productivity product photography.",
+      "original": "originals/systems.png"
+    },
+    {
+      "key": "creative",
+      "prompt": "Create a premium photorealistic editorial photograph for a professional website homepage service spotlight. Landscape 3:2, tactile real materials, sophisticated modern art direction, excellent clarity, warm neutral stone/ivory workspace with restrained sage and terracotta accents, natural softbox light and realistic shadows. Main subject centered and legible in a crop. No words, no logos, no watermarks, no stock icon, no floating UI card, no cartoon, no generic flat illustration. A modern digital creative workstation with calibrated desktop monitor displaying a beautiful landscape photograph in a refined visual editing interface without readable text, a slim pen tablet and stylus, camera lens, subtle paper color samples. Elegant editorial visual design and photo/video/document tool concept.",
+      "original": "originals/creative.png"
+    },
+    {
+      "key": "network",
+      "prompt": "Create a premium photorealistic editorial photograph for a professional website homepage service spotlight. Landscape 3:2, tactile real materials, sophisticated modern art direction, excellent clarity, warm neutral stone/ivory workspace with restrained sage and terracotta accents, natural softbox light and realistic shadows. Main subject centered and legible in a crop. No words, no logos, no watermarks, no stock icon, no floating UI card, no cartoon, no generic flat illustration. A premium home connectivity workstation: sculptural matte-white modern Wi-Fi router, neat ethernet cable and laptop with a tasteful abstract line chart on screen, subtle world globe out of focus. Precise tactile objects, sophisticated network speed and online connectivity concept, no logos or text.",
+      "original": "originals/network.png"
+    },
+    {
+      "key": "privacy",
+      "prompt": "Create a premium photorealistic editorial photograph for a professional website homepage service spotlight. Landscape 3:2, tactile real materials, sophisticated modern art direction, excellent clarity, warm neutral stone/ivory workspace with restrained sage and terracotta accents, natural softbox light and realistic shadows. Main subject centered and legible in a crop. No words, no logos, no watermarks, no stock icon, no floating UI card, no cartoon, no generic flat illustration. A sophisticated digital privacy and security still life: a modern closed aluminum laptop with one small unbranded physical USB security key beside it and a smartphone with a refined minimal lock screen motif, carefully lit dark graphite and warm stone surface, elegant confident real cybersecurity product photography. No giant padlock props, no hacker hoodies, no text.",
+      "original": "originals/privacy.png"
+    },
+    {
+      "key": "study",
+      "prompt": "Create a premium photorealistic editorial photograph for a professional website homepage service spotlight. Landscape 3:2, tactile real materials, sophisticated modern art direction, excellent clarity, warm neutral stone/ivory workspace with restrained sage and terracotta accents, natural softbox light and realistic shadows. Main subject centered and legible in a crop. No words, no logos, no watermarks, no stock icon, no floating UI card, no cartoon, no generic flat illustration. A sophisticated study and knowledge workspace: open premium notebook with neat nonverbal geometric diagrams, mechanical pencil, scientific calculator and slim tablet showing a clean document layout with simple chart shapes and no readable text, beautiful daylight, tangible organized desk. Professional learning/productivity concept, not a classroom stock image.",
+      "original": "originals/study.png"
+    },
+    {
+      "key": "social",
+      "prompt": "Create a premium photorealistic editorial photograph for a professional website homepage service spotlight. Landscape 3:2, tactile real materials, sophisticated modern art direction, excellent clarity, warm neutral stone/ivory workspace with restrained sage and terracotta accents, natural softbox light and realistic shadows. Main subject centered and legible in a crop. No words, no logos, no watermarks, no stock icon, no floating UI card, no cartoon, no generic flat illustration. A sophisticated content-creation workstation: smartphone on a minimal desktop stand displaying a clean visual content calendar with small thumbnail photographs and no legible text, compact mirrorless camera and tasteful planner notebook, elegant real social scheduling and creator tools concept, modern premium commercial photo.",
+      "original": "originals/social.png"
+    },
+    {
+      "key": "audio",
+      "prompt": "Create a premium photorealistic editorial photograph for a professional website homepage service spotlight. Landscape 3:2, tactile real materials, sophisticated modern art direction, excellent clarity, warm neutral stone/ivory workspace with restrained sage and terracotta accents, natural softbox light and realistic shadows. Main subject centered and legible in a crop. No words, no logos, no watermarks, no stock icon, no floating UI card, no cartoon, no generic flat illustration. A professional modern audio and voice production workspace: elegant unbranded broadcast microphone on slim boom arm, premium headphones on warm wooden desk, laptop softly out of focus showing audio waveform shapes without text, quiet acoustic studio daylight, refined editorial music/voice editing concept. No performer, no brand, no logos.",
+      "original": "originals/audio.png"
+    },
+    {
+      "key": "ai",
+      "prompt": "Create a premium photorealistic editorial photograph for a professional website homepage service spotlight. Landscape 3:2, tactile real materials, sophisticated modern art direction, excellent clarity, warm neutral stone/ivory workspace with restrained sage and terracotta accents, natural softbox light and realistic shadows. Main subject centered and legible in a crop. No words, no logos, no watermarks, no stock icon, no floating UI card, no cartoon, no generic flat illustration. A premium editorial concept photograph of an advanced creative technology lab: translucent sculptural glass object with delicate luminous internal geometric structure resting on a matte stone pedestal, a modern workstation softly blurred behind showing an abstract generative 3D form. Tangible optical realism, high-end contemporary design, subtle cool light balanced with warm neutrals. No floating icons, no robot face, no text.",
+      "original": "originals/ai.png"
+    }
+  ]
+}
