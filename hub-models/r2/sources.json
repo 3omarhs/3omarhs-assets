@@ -1,0 +1,72 @@
+{
+  "checkedAt": "2026-12-29T22:27:02.674Z",
+  "endpoint": "https://api.printables.com/graphql/",
+  "query": "pulp",
+  "items": [
+    {
+      "id": "82144",
+      "name": "Pulp It!",
+      "slug": "pulp-it",
+      "user": {
+        "publicUsername": "Agustin Arroyo",
+        "handle": "flowalistik"
+      },
+      "image": {
+        "filePath": "media/prints/82144/images/879356_f0accd97-57a1-40cb-a234-b6ba51dece7f/pulpit_flowalistik_product7-web.jpg"
+      },
+      "assetFile": "printables-82144.jpg"
+    },
+    {
+      "id": "1605916",
+      "name": "Gaudí Panot Tile -  3 Part Paper Pulp Mold",
+      "slug": "gaudi-panot-tile-3-part-paper-pulp-mold",
+      "user": {
+        "publicUsername": "valde",
+        "handle": "valde"
+      },
+      "image": {
+        "filePath": "media/prints/1c84cb63-cca5-4818-a209-09426fde15bf/images/12082378_bdf1bde5-c35f-44da-8624-44fffc6ecae3_ac950a10-1536-440c-985e-86513124110c/pxl_20241218_202045015mp.jpg"
+      },
+      "assetFile": "printables-1605916.jpg"
+    },
+    {
+      "id": "409724",
+      "name": "Pulp it - Form für kleines Pappmaché -Herz",
+      "slug": "pulp-it-form-fur-kleines-pappmache-herz",
+      "user": {
+        "publicUsername": "chris0049",
+        "handle": "chris0049_172003"
+      },
+      "image": {
+        "filePath": "media/prints/409724/images/3404260_5cdd219a-8f9b-416c-97d9-3ecdb2256e0c/img_5115.jpeg"
+      },
+      "assetFile": "printables-409724.jpg"
+    },
+    {
+      "id": "409746",
+      "name": "Pulp it - Form für 50mm Pappmaché -Herz",
+      "slug": "pulp-it-form-fur-50mm-pappmache-herz",
+      "user": {
+        "publicUsername": "chris0049",
+        "handle": "chris0049_172003"
+      },
+      "image": {
+        "filePath": "media/prints/409746/images/3405026_272d6f41-a84c-486b-b0db-5ece3fd77a73/img_5117.jpeg"
+      },
+      "assetFile": "printables-409746.jpg"
+    },
+    {
+      "id": "221602",
+      "name": "Cardboard Pulp Press",
+      "slug": "cardboard-pulp-press",
+      "user": {
+        "publicUsername": "RockChewer",
+        "handle": "RockChewer"
+      },
+      "image": {
+        "filePath": "media/prints/221602/images/2026101_acb251a6-2adf-46d2-91d4-3ed706d98a8b/img_3299.jpeg"
+      },
+      "assetFile": "printables-221602.jpg"
+    }
+  ]
+}
