@@ -1,0 +1,194 @@
+[
+  {
+    "project": "dog-face",
+    "asset": "hero",
+    "sha256": "8f01f7f697fcf379d8c5016b1af480c23206498a9135834f9e1f8edc73996ebc",
+    "prompt": "Create ONE premium vertical9:16 editorial cover photograph using ONLY the finished origami dog in the lower-right panel as exact paper-shape reference. Show that single finished ochre dog face alone, centred on warm ivory limestone, complete shape visible with generous breathing room. Preserve its two hanging ears, single simple WHITE TRIANGULAR folded muzzle, polygon face outline and optional small pencil eyes/nose. Do not invent extra muzzle flaps or add separate paper. No contact sheet, no other panels, no text/logos/arrows. Crisp genuine paper texture, soft refined light, luxury craft photography.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "dog-face",
+    "asset": "steps-1",
+    "sha256": "13386b203de1d57a2a23fba4e9695fcfe54f24bb270e9535daaea2dc084cc470",
+    "prompt": "Correct this origami tutorial contact sheet. Preserve professional photographic paper and lighting, the exact TWO COLUMN THREE ROW six-photo layout. Critical geometry correction: panel2 and panel3 MUST show a DOWNWARD-POINTING triangle: closed long edge horizontal at TOP, lone point at BOTTOM. Panel1 remains a white diamond. Panel2 downward ochre triangle, panel3 same downward ochre triangle with a subtle vertical centre crease. Panel4: fold ONLY the left UPPER corner downward as a hanging left ear; remaining right body still slopes down to the lone bottom centre point. Panel5: both upper corners folded downward symmetrically to form hanging ears, lone centre lower point still pointing DOWN. Panel6: turn ONLY that lone lower centre point UP so its WHITE reverse is exposed as a triangular muzzle, plus optional small black pencil eyes and nose. Do NOT invent extra sheet pieces. Do not make up-facing triangles anywhere after panel1. Each photo must illustrate exactly the described paper geometry and follow physically from the last. No text/arrows/labels/extra objects. Keep all corners inside each frame.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "cat-face",
+    "asset": "hero",
+    "sha256": "643b797dfdfbabf677704b9097d3235a3b9c7930d16c138c8ccbe0d159c26c90",
+    "prompt": "Create ONE single-model portrait9:16 premium origami cover photograph. Use ONLY the finished cat face in the bottom-right panel as exact shape reference: terracotta hexagonal flat face, two pointed upright ears, small pencil eyes/whiskers optional. NO WHITE MUZZLE, no extra lower folds or added paper. Preserve the exact outline of that final panel. Place that one complete model alone on warm ivory limestone with natural daylight, fine paper texture and generous empty space. No contact sheet, no other models, no labels/text/arrows/logos. Professional craft magazine photography.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "cat-face",
+    "asset": "steps-1",
+    "sha256": "07099fc5330b8031b2a2ac8728aed2558bb03c8b14c5a9d720e079dcdddad1cd",
+    "prompt": "Photographic origami teaching contact sheet: EXACTLY SIX equally sized panels, TWO COLUMNS by THREE ROWS. Left-to-right, top-to-bottom. No gutters, text, numbers, arrows or labels. Each panel shows a different consecutive paper checkpoint. Overhead camera, plain ivory tabletop, the SAME single terracotta orange sheet with white reverse, consistent orientation and scale, realistic folds, macro texture, no hands or extra pieces. Subject traditional flat cat face with upright pointed ears. State AFTER each action: 1: Place the square as a diamond, colour side down. 2: Fold bottom to top to form an upward triangle. 3: Fold in half left to right and reopen; this is the centre guide. 4: Fold the left corner diagonally upward, leaving its tip above the face. 5: Fold the right corner upward at the same angle to make the other ear. 6: Fold the centre top point down, turn the model over and draw the face. Accuracy: show the physical layer arrangement, open pockets and fold direction exactly. Do not jump to the finished model early. Last panel is the described final model. Keep the complete paper inside EVERY cell. This is a teaching photograph, not a generic icon or drawing.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "corner-bookmark",
+    "asset": "hero",
+    "sha256": "6fc608d7601446fbe4d07212e7b3894b3aa158e0b7275554cb52f9fbd059ebc5",
+    "prompt": "Premium photorealistic origami lesson cover, vertical9:16. ONE finished traditional triangular corner bookmark pocket, made from one sheet of deep teal green paper with white reverse. On warm ivory stone, macro paper fibres, crisp physically plausible folds, natural studio shadows, luxury craft magazine quality. Complete object inside frame. No extra models, no repeated copies, no text, no numbers, no arrows, no logos, no hands. Specific shape must unmistakably match The page-corner pocket. A single teal triangular pocket fitted on the top-right corner of one plain cream book page; no readable text.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "corner-bookmark",
+    "asset": "steps-1",
+    "sha256": "cc17062ed1741aa4bf01b304b61bd9551be0d5ef11aa767a5c7eae8a88df05d3",
+    "prompt": "Correct this SIX-panel 2-column3-row photographic lesson. Keep panels1 white diamond and2 upward teal triangle. Panel3 must show the unfolded upward triangle with TWO diagonal crease lines that run from the MIDPOINT of the BOTTOM base up to the midpoints of its two sloping sides (an upside-down V shape in the lower triangle), NOT only a vertical line. Panel4 keep front top layer folded down to base midpoint, a WHITE downward triangle in the centre, rear layer still upward behind it. Panel5 physically fold left base corner all the way UP to top point then tuck that corner DOWN into the centre pocket: resulting OUTLINE is no longer the original wide triangle; it is smaller on the left with a tucked diamond/square flap and still-wide right corner. Panel6 fold and tuck right base corner in identically: final OUTLINE is a small SQUARE turned45degrees (diamond), with a diagonal/triangular pocket opening, not a wide original triangle. Show a true corner bookmark pocket. Only one continuous sheet each panel, no extra pieces, no text/arrows/numbers. Maintain paper texture, six equal panels, same overhead camera.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "paper-cup",
+    "asset": "hero",
+    "sha256": "58b7da2de0b5811d908227eedbea0174dd03480a81ed568d9a62ed373537d972",
+    "prompt": "Premium photorealistic origami lesson cover, vertical9:16. ONE finished traditional pentagonal origami cup with crossed flaps and open rim, made from one sheet of sage green paper with white reverse. On warm ivory stone, macro paper fibres, crisp physically plausible folds, natural studio shadows, luxury craft magazine quality. Complete object inside frame. No extra models, no repeated copies, no text, no numbers, no arrows, no logos, no hands. Specific shape must unmistakably match The little paper cup. One small upright pentagonal paper cup with two crossed front flaps, open top rim, no handle.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "paper-cup",
+    "asset": "steps-1",
+    "sha256": "832a1ad58e9d889417dacb008eab812ec2617e5d242a22c856717ffb3dfc18e8",
+    "prompt": "Correct only panel4 (middle RIGHT) of this precise six-panel photographic origami cup tutorial. At panel4 the cup is STILL FLAT: the left and right side corners have been folded across one another into a flat pentagonal form, but BOTH top triangular flaps are STILL UNFOLDED and rise as a pointed triangular top above the new horizontal crossing-flap line. No open cup or rim at panel4. Panel5 may show front top triangle folded down over the overlapping flaps; the rear triangle is folded to back. Panel6 alone is the final opened cup. Preserve panels1/2/3 and natural paper texture, same single sage sheet/white reverse, exact2columns3rows. No text, arrows, extra paper or labels.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "dart-plane",
+    "asset": "hero",
+    "sha256": "142a1454d699b347f786470099a8cb08d8246e4174f85cf59137c3ef9b27165e",
+    "prompt": "Premium photorealistic editorial origami cover, portrait9:16. Exactly ONE finished classic long narrow dart paper airplane with symmetrical wings made from one sheet of icy pale blue paper, white reverse. Complete object on plain warm ivory stone with soft natural shadows, macro paper fibres, crisp physically plausible folds and no fake seams. Understated luxury craft magazine quality. No extra model/copies, text, numbers, arrows, logos, hands or cartoon styling. Classic folded dart airplane: pointed nose, narrow central fuselage, two matching broad triangular wings; no invented tail fins.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "dart-plane",
+    "asset": "steps-1",
+    "sha256": "3d96e82f9aa383d875ee143bd54011eabc58094af6965c3738200d5ad156b064",
+    "prompt": "Create a precise photographic origami teaching sheet. EXACTLY SIX EQUAL panels in TWO COLUMNS and THREE ROWS. Read left-to-right, top-to-bottom. Same single icy pale blue sheet/white reverse throughout, overhead camera, plain ivory table, realistic paper layers, macro texture, no hands, no text/numbers/arrows/gutters. Subject: classic long narrow dart paper airplane with symmetrical wings. Each panel is a DIFFERENT checkpoint AFTER the following action: 1: Start with an A4 sheet upright. Fold lengthwise in half and reopen. 2: Fold both upper corners to the centre crease. Match the inner edges without overlap. 3: Fold the new left and right sloping edges toward the centre again. 4: Close the model in half along the original centre fold, keeping folds outside. 5: Fold one wing down parallel to the bottom, leaving a 2 cm fuselage; repeat on the other side. 6: Open both wings to a shallow V and test with a gentle level launch. No missing steps or early finished models; preserve actual paper topology. Pay special attention to front/back faces, keeping references before folding, and correct final structure. Show ALL paper corners inside each cell. Six genuinely sequential craft photographs, not icons.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "fortune-teller",
+    "asset": "hero",
+    "sha256": "267f41c77ee71037a4afe244d8223ee05cd3846ed24573db721a56aa0f48562c",
+    "prompt": "Premium photorealistic editorial origami cover, portrait9:16. Exactly ONE finished traditional four-finger-pocket origami fortune teller made from one sheet of muted lavender paper, white reverse. Complete object on plain warm ivory stone with soft natural shadows, macro paper fibres, crisp physically plausible folds and no fake seams. Understated luxury craft magazine quality. No extra model/copies, text, numbers, arrows, logos, hands or cartoon styling. Recognizable four-finger-pocket cootie catcher partly open, four raised corners and four joined pockets; blank paper with no writing.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "fortune-teller",
+    "asset": "steps-1",
+    "sha256": "ff5989155c20ff151461082450797f07a5790e4e9b92ef7124f38d0cc3feb538",
+    "prompt": "Create a precise photographic origami teaching sheet. EXACTLY SIX EQUAL panels in TWO COLUMNS and THREE ROWS. Read left-to-right, top-to-bottom. Same single muted lavender sheet/white reverse throughout, overhead camera, plain ivory table, realistic paper layers, macro texture, no hands, no text/numbers/arrows/gutters. Subject: traditional four-finger-pocket origami fortune teller. Each panel is a DIFFERENT checkpoint AFTER the following action: 1: Fold the square in half in both directions, then reopen to mark the centre. 2: Bring all four corners to the centre; press the diagonal folds. 3: Turn the folded square over without unfolding it. 4: Again fold each of the four corners into the new centre. 5: Fold the small square in half horizontally and vertically, then reopen. 6: Slide thumbs and index fingers under the four outside flaps; push toward the centre to raise the pockets. Add colours outside, numbers inside and messages beneath the triangle flaps. No missing steps or early finished models; preserve actual paper topology. Pay special attention to front/back faces, keeping references before folding, and correct final structure. Show ALL paper corners inside each cell. Six genuinely sequential craft photographs, not icons.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "heart",
+    "asset": "hero",
+    "sha256": "b3bdcbff019b09d32aa69447d345fea1a04d601f46e96a529388b5172fc0407f",
+    "prompt": "Premium photorealistic editorial origami cover, portrait9:16. Exactly ONE finished simple flat origami heart with two softened upper lobes and one pointed bottom made from one sheet of warm coral pink paper, white reverse. Complete object on plain warm ivory stone with soft natural shadows, macro paper fibres, crisp physically plausible folds and no fake seams. Understated luxury craft magazine quality. No extra model/copies, text, numbers, arrows, logos, hands or cartoon styling. Simple flat folded paper heart, coral front, two gently flattened folded upper lobes and one lower point; not inflated, no hollow 3D sculpture.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "heart",
+    "asset": "steps-1",
+    "sha256": "f1e78cb8e5367ddc5a5f3c5337b411638b33f7eb283b2b718ce3af5df93455a8",
+    "prompt": "Repair this six-panel photographic origami HEART sequence. Same TWO COLUMN THREE ROW layout, paper/lighting/camera. Preserve panels1 diamond with cross,2 top point folded down to centre. CRITICAL panel3: fold the BOTTOM point UP to the midpoint of the top straight folded edge; the lower point MUST disappear. Result is a LOW WIDE HEXAGON with a STRAIGHT HORIZONTAL BOTTOM EDGE, NOT a downward-pointing diamond. Panel4: fold ONLY the lower left sloping half UP toward vertical centre; left half now forms the LEFT UPPER HEART LOBE, right half still a low wide side flap; keep lower centre hinge point fixed. Panel5: mirror on right, so TWO upward lobes form a recognizable heart with a central V notch at top and a single bottom heart point. Panel6: turn over and fold back top and side corner tips, giving a neat finished coral heart with flattened/rounded upper corners. Panel3 and4 must NOT be unchanged downward diamonds or triangles. Do NOT substitute a different heart method. Real paper topology, same coral front/white reverse. No text/numbers/arrows, no hands, no added pieces. Every panel full paper visible.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "paper-boat",
+    "asset": "hero",
+    "sha256": "addbcfac071bd98c47b0d96040ca7c3ad0fbbb523eff7d0da30a9482a278ce6c",
+    "prompt": "Premium photorealistic editorial origami cover, vertical9:16. Exactly ONE traditional rectangle-sheet origami boat with pointed hull ends and an upright central triangular sail folded from one sheet of cobalt blue paper with white reverse. Complete object, centred on warm ivory stone, natural daylight and refined soft shadows, tactile paper fibres, crisp structurally plausible folds, professional luxury craft photography. Classic folded boat, narrow pointed hull at both ends, a single central upright triangle. No separate glued mast, no extra sail or flag. No extra objects/models, text/logos/numbers/arrows/hands. Never illustrate with vector shapes.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "paper-boat",
+    "asset": "steps-1",
+    "sha256": "c4493b21264cba782bc548e898f5c80a53d3ec4d62e0eb7b9774d14002555e91",
+    "prompt": "A precise professional photographic origami teaching contact sheet. EXACTLY SIX equal photographs in TWO COLUMNS by THREE ROWS, no gutters/text/labels/arrows. Same ONE cobalt blue sheet with white reverse, overhead ivory worktable, realistic paper texture/layers, no hands, complete paper inside every cell. Lesson traditional rectangle-sheet origami boat with pointed hull ends and an upright central triangular sail. These are the FIRST SIX checkpoints, not the whole project. Do NOT show the final project early. State AFTER each action: 1: Lay an A4 rectangle upright on the table. Check: Short edges at the top and bottom. 2: Bring the top short edge down to the bottom short edge. Check: A wide double-layer rectangle, closed at the top. 3: Fold left to right to mark the midpoint, then reopen that last fold. Check: A vertical centre mark. 4: Fold both closed top corners down to the centre line. Leave the bottom strip uncovered. Check: A triangular roof above two bottom strips. 5: Fold the front bottom strip upward along the triangle base. Check: The first brim lies against the triangle. 6: Turn over and fold the other bottom strip upward. Tuck projecting brim corners around the side edges. Check: A neat hat with an opening underneath. Physical fold directions and front/back layers must be exact; use a real paper hat for boat checkpoint6, and a flattened elongated blintz shape for box checkpoint6, NOT finished boat/box. Distinct progressive photographs, same camera and paper.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "paper-boat",
+    "asset": "steps-2",
+    "sha256": "a659c034df61007f57270414e575452acb39da4e03d3360d6cbc011b35196eb9",
+    "prompt": "Create the NEXT photographic origami teaching sheet using the supplied first sheet ONLY for paper/style and starting state at its last panel. New sheet must contain SIX NEW states, TWO equal COLUMNS by THREE equal ROWS, no gutters/labels/text/arrows. Same single cobalt blue sheet/white reverse and same tabletop/camera. Subject traditional rectangle-sheet origami boat with pointed hull ends and an upright central triangular sail. Show states AFTER these actions, left-to-right/top-to-bottom: 7: Open the underside. Bring the two bottom corners together and flatten the opening into a diamond. Expected: A flat diamond with overlapping lower edges. 8: Fold the front bottom point up to the top point. Expected: A small triangle on the front. 9: Turn over and fold the remaining bottom point up. Expected: A thick triangle, open at the bottom. 10: Open this triangle from underneath and flatten it into a smaller diamond. Expected: Two separable upper points. 11: Hold the two outer upper points and pull them apart sideways gently. Let the centre triangle rise while the hull opens. Expected: The hull opens beneath an upright triangle. 12: Open the underside enough to let the boat stand. Balance the ends; keep the model dry for display. Expected: Two pointed ends, a central triangle and an open hull.Diamond->triangle->trianglebothsides->smallerdiamond->partiallyopenedboat->completeboat. NO rectangular box, no invented mast. Keep all paper in every frame; physically plausible layers, high-quality macro craft photography. Never repeat the previous six states.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "masu-box",
+    "asset": "hero",
+    "sha256": "6fc62da5112128ebd94ffc2de6adef9065b45506c9a369265633d6552e434573",
+    "prompt": "Premium photorealistic editorial origami cover, vertical9:16. Exactly ONE traditional open square origami masu box with four upright walls and folded interior base folded from one sheet of warm sandy beige paper with white reverse. Complete object, centred on warm ivory stone, natural daylight and refined soft shadows, tactile paper fibres, crisp structurally plausible folds, professional luxury craft photography. Square open paper box with FOUR straight upright walls and visible folded interior floor; no separate lid, no glued pieces. No extra objects/models, text/logos/numbers/arrows/hands. Never illustrate with vector shapes.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "masu-box",
+    "asset": "steps-1",
+    "sha256": "2e6dbfa40f01fa7544ce7de2b30a2074661fc886c71f3f3f791915c16eb84f0b",
+    "prompt": "A precise professional photographic origami teaching contact sheet. EXACTLY SIX equal photographs in TWO COLUMNS by THREE ROWS, no gutters/text/labels/arrows. Same ONE warm sandy beige sheet with white reverse, overhead ivory worktable, realistic paper texture/layers, no hands, complete paper inside every cell. Lesson traditional open square origami masu box with four upright walls and folded interior base. These are the FIRST SIX checkpoints, not the whole project. Do NOT show the final project early. State AFTER each action: 1: Place a square white side up with horizontal and vertical edges. Check: A flat square. 2: Fold left to right and reopen; fold bottom to top and reopen. Check: A cross locates the centre. 3: Fold all four corners into the centre to make a smaller blintz square. Check: Four triangular flaps meet centrally. 4: Rotate so the small square has horizontal and vertical edges. Fold its top and bottom edges to the centre, crease and reopen those edges. Check: Two parallel quarter guides. 5: Fold the left and right edges to the centre, crease and reopen. Check: A small square is marked at the centre. 6: Unfold the top and bottom corner flaps completely. Keep the left and right corner flaps closed. Check: An elongated shape with two pointed ends. Physical fold directions and front/back layers must be exact; use a real paper hat for boat checkpoint6, and a flattened elongated blintz shape for box checkpoint6, NOT finished boat/box. Distinct progressive photographs, same camera and paper.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "masu-box",
+    "asset": "steps-2",
+    "sha256": "64543636cab6f2fd306260ba1e5b5e63dad1cacd4087944971decd260349a019",
+    "prompt": "Create the NEXT photographic origami teaching sheet using the supplied first sheet ONLY for paper/style and starting state at its last panel. New sheet must contain SIX NEW states, TWO equal COLUMNS by THREE equal ROWS, no gutters/labels/text/arrows. Same single warm sandy beige sheet/white reverse and same tabletop/camera. Subject traditional open square origami masu box with four upright walls and folded interior base. Show states AFTER these actions, left-to-right/top-to-bottom: 7: Raise the left and right side bands on their creases to roughly 90 degrees. Expected: Two opposite walls stand; both ends lie flat. 8: At the top end, press both small diagonal corner creases inward to let the end rise between the walls. Expected: The upper corner folds bend inward. 9: Wrap that top end over its wall. Fold its large triangular tip down inside to the floor centre. Expected: Three walls stand and one end flap lies inside. 10: Guide the two diagonal corners at the remaining open end inward. Expected: The last wall is ready to rise. 11: Fold the last end over its wall and press its triangular tip into the floor centre. Expected: Four walls stand; the end tips meet inside. 12: Square the corners gently and flatten the floor. Test with a few lightweight, dry craft pieces. Expected: A square box with no loose flap above the rim.Two walls standing->cornerscollapsedin->oneendwrapped->othercornerscollapsed->fourwallslocked->finished open box. Do not show four completed walls at the first panel. Keep all paper in every frame; physically plausible layers, high-quality macro craft photography. Never repeat the previous six states.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "crane",
+    "asset": "hero",
+    "sha256": "344e7dd1648edc128c8cfa848121b8e47c8f5a2357d2d64b0492f60cf88da163",
+    "prompt": "Premium photorealistic editorial origami cover, vertical9:16. Exactly ONE traditional origami crane with spread wings thin raised neck bent head and a raised pointed tail folded from one sheet of warm ivory white paper with white reverse. Complete object, centred on warm ivory stone, natural daylight and refined soft shadows, tactile paper fibres, crisp structurally plausible folds, professional luxury craft photography. Exactly TWO spread broad wings, ONE thin neck with a small downward bent beak and ONE separate thin pointed tail. A real traditional bird-base crane, not a realistic bird sculpture. No extra objects/models, text/logos/numbers/arrows/hands. Never illustrate with vector shapes.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "crane",
+    "asset": "steps-1",
+    "sha256": "0d1088dc32f453599e7ecd56f4ad089d691b8ff08a831724b642468537a987c5",
+    "prompt": "Precise photographic origami crane teaching sheet. EXACTLY SIX equal photos, TWO COLUMNS THREE ROWS, no gutters/text/numbers/arrows. Single warm ivory paper with visibly whiter reverse, overhead on plain light taupe tabletop, crisp paper texture, real folded layers, no hands, show all paper corners. ONLY checkpoints1–6 of an18-step traditional crane; do NOT show a completed crane early. States AFTER each action: 1: Begin with the coloured face up. Fold and unfold along both diagonals. Expected: Two diagonal creases cross centrally. 2: Turn over. Fold and unfold in half horizontally and vertically. Expected: Straight folds bend opposite to the diagonals. 3: Bring left and right corners inward and down toward the bottom corner. Let the top corner follow; flatten into a square base. Expected: A layered diamond with open points at the bottom. 4: On the front layer, fold both lower sloping edges to the centre. Expected: A narrow kite on the front. 5: Fold the top triangle down across the upper kite edges. Crease, then reopen the top and both side folds. Expected: Three guide creases on the front diamond. 6: Lift the front bottom point. Let the sides reverse inward on the guides; flatten the long diamond into a petal fold. Expected: A long front diamond. Critical: panel3 square base is a downward-opening layered diamond; panel4 only FRONT layer lower edges make narrow kite; panel5 those folds REOPEN with guide lines; panel6 is a lifted long petal-fold diamond while rear square base remains underneath. No flying bird, no sculpture, no repeated panels. Accurate paper construction references.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "crane",
+    "asset": "steps-2",
+    "sha256": "10d5ab70788733a9915a1b6260ac91d7ceecee6f2a1e370c974bbc612fea0931",
+    "prompt": "Create the NEXT photographic origami teaching sheet using the supplied first sheet ONLY for paper/style and starting state at its last panel. New sheet must contain SIX NEW states, TWO equal COLUMNS by THREE equal ROWS, no gutters/labels/text/arrows. Same single warm ivory white sheet/white reverse and same tabletop/camera. Subject traditional origami crane with spread wings thin raised neck bent head and a raised pointed tail. Show states AFTER these actions, left-to-right/top-to-bottom: 7: Turn over with the finished petal fold closed underneath. Expected: The untouched square flap faces up. 8: Fold both lower edges of this rear flap to the centre, crease and reopen. Expected: Matching kite guide creases on the rear. 9: Lift its bottom point and repeat the petal fold into a matching long diamond. Expected: A bird base with two separate lower legs. 10: Point the split legs downward. Narrow the front lower edges toward the centre, leaving a tiny gap. Expected: Two narrow front legs without overlap. 11: Turn over and narrow the lower edges on the back in the same way. Expected: Two slim legs beneath broad wing flaps. 12: Fold one slim leg diagonally upward to mark the neck angle, then reopen that fold. Expected: A diagonal guide at one leg root.These are MIDDLE states7–12, not a finished bird. At state9 create true bird base with TWO SEPARATE lower legs. State10/11 narrow those two legs on each face. State12 one slim leg is angled up ONLY as a temporary crease guide. No completed crane or spread wings. Keep all paper in every frame; physically plausible layers, high-quality macro craft photography. Never repeat the previous six states.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  },
+  {
+    "project": "crane",
+    "asset": "steps-3",
+    "sha256": "59684ec7a360fe1f63fdaa514821b63cdfcc6ea34e17aa770d8b23f65a1b6a8c",
+    "prompt": "Create a premium photorealistic origami instruction atlas: exactly TWO columns by THREE rows, six separate evenly sized panels, read left to right top to bottom, thin white gutters. Warm stone desktop, overhead camera, ivory paper, crisp real paper texture and folds, no text, no numbers, no drawn arrows. Reference shows the previous six states of the SAME traditional crane bird base, which ends with two narrow split legs pointing DOWN and a broad elongated diamond wing layer pointing UP. Show NEXT six states 13-18 accurately: panel1 inside-reverse ONE narrow lower leg up at left as a straight neck, other narrow leg remains down, broad wings remain closed upright; panel2 inside-reverse OTHER narrow leg up to right as straight tail, so two slim upward projections beside CLOSED broad wings; panel3 inside-reverse tiny tip of LEFT neck downward to make beak/head; panel4 fold ONE broad wing downward to left leaving other broad wing still upright; panel5 fold second broad wing down to right, crane now has exactly two broad wings, one slender bent neck/head and one slender straight tail; panel6 finished traditional paper crane with wings gently spread horizontally in natural three quarter view, identical paper. Physically plausible folds only, distinguish narrow legs from broad wings. Do not show finished crane until final two panels. Beautiful photography but instructional geometry takes priority.",
+    "generator": "built-in imagegen",
+    "use": "Generated photographic-style reference, not a physical fold test"
+  }
+]
