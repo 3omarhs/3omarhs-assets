@@ -1,0 +1,65 @@
+{
+  "materials": [
+    {
+      "file": "metal_plate-Diffuse.jpg",
+      "asset": "metal_plate",
+      "source": "https://polyhaven.com/a/metal_plate",
+      "license": "CC0-1.0",
+      "sha256": "c6b6739eac2c75ccc898e753d7833df24eafbdb9aa92fb6eabfb92abd1a680a5",
+      "bytes": 692234
+    },
+    {
+      "file": "metal_plate-nor_gl.jpg",
+      "asset": "metal_plate",
+      "source": "https://polyhaven.com/a/metal_plate",
+      "license": "CC0-1.0",
+      "sha256": "994f851a84d52b51e97906021a1b7070ee6eac9a789fef041132268de47d8e6b",
+      "bytes": 770307
+    },
+    {
+      "file": "metal_plate-Rough.jpg",
+      "asset": "metal_plate",
+      "source": "https://polyhaven.com/a/metal_plate",
+      "license": "CC0-1.0",
+      "sha256": "756308485ce742a52831453c296452f48cf0adead7d85adfffd34c08dce23ec1",
+      "bytes": 775206
+    },
+    {
+      "file": "plastered_wall_02-Diffuse.jpg",
+      "asset": "plastered_wall_02",
+      "source": "https://polyhaven.com/a/plastered_wall_02",
+      "license": "CC0-1.0",
+      "sha256": "0a316ffd3f953a902325c06afb5a5863bbf71d13a353f9d85378562adca79603",
+      "bytes": 436395
+    },
+    {
+      "file": "plastered_wall_02-nor_gl.jpg",
+      "asset": "plastered_wall_02",
+      "source": "https://polyhaven.com/a/plastered_wall_02",
+      "license": "CC0-1.0",
+      "sha256": "0f1b4ea0c4707ea133f133c020923bddd8610a43a153281dad15d49f39ad9624",
+      "bytes": 960241
+    },
+    {
+      "file": "plastered_wall_02-Rough.jpg",
+      "asset": "plastered_wall_02",
+      "source": "https://polyhaven.com/a/plastered_wall_02",
+      "license": "CC0-1.0",
+      "sha256": "6c317c0e647b02259601690bd33501bbc825858c6d1715cd0f8f46a5b51f6db4",
+      "bytes": 173930
+    },
+    {
+      "file": "venice_sunset-hdr.hdr",
+      "asset": "venice_sunset",
+      "source": "https://polyhaven.com/a/venice_sunset",
+      "license": "CC0-1.0",
+      "sha256": "92fe2b29b1957828fb8925a57633540bbba5bf380d9285ed553443e834249352",
+      "bytes": 1440400
+    }
+  ],
+  "character_reference": {
+    "file": "boy-tpose-reference.png",
+    "method": "built-in image generation from owner-provided pose sheet, T-pose preparation",
+    "not_a_3d_model": true
+  }
+}
