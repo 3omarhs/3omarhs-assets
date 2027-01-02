@@ -61,5 +61,19 @@
     "file": "boy-tpose-reference.png",
     "method": "built-in image generation from owner-provided pose sheet, T-pose preparation",
     "not_a_3d_model": true
+  },
+  "character_mesh": {
+    "file": "boy-generated-tpose.glb",
+    "tool": "TripoSR CPU reconstruction",
+    "source": "https://github.com/VAST-AI-Research/TripoSR",
+    "tool_license": "MIT",
+    "weights": "stabilityai/TripoSR",
+    "reference": "boy-tpose-reference.png",
+    "grid": 160,
+    "triangles": 19616,
+    "vertices": 9810,
+    "sha256": "fe66cb6342a9104490606bc962854d9ef792fa482b6532e9941884433e2fa5c7",
+    "status": "candidate pending visual review; no likeness guarantee",
+    "paid_cost": 0
   }
 }
