@@ -75,5 +75,9 @@
     "sha256": "fe66cb6342a9104490606bc962854d9ef792fa482b6532e9941884433e2fa5c7",
     "status": "candidate pending visual review; no likeness guarantee",
     "paid_cost": 0
+  },
+  "rear_reference": {
+    "file": "boy-rear-reference.png",
+    "method": "built-in image generation from prepared owner-reference T-pose; rear texture view"
   }
 }
