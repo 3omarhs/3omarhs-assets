@@ -74,7 +74,10 @@
     "vertices": 9810,
     "sha256": "fe66cb6342a9104490606bc962854d9ef792fa482b6532e9941884433e2fa5c7",
     "status": "candidate pending visual review; no likeness guarantee",
-    "paid_cost": 0
+    "paid_cost": 0,
+    "corrected_file": "boy-character.glb",
+    "correction": "CPU marching-cubes winding corrected to outward positive volume before rigging",
+    "corrected_sha256": "448325ec2ae94c0e47c305d0df04f1f3a7ac917b6c505de3cd80d67864bdce7f"
   },
   "rear_reference": {
     "file": "boy-rear-reference.png",
